@@ -18,6 +18,10 @@ Desde el momento que una estación pide una pizza comienza un contador de 30 seg
 ### Dinero
 El objetivo de cada nivel es entregar un número determinado de pizzas en cada nivel y obtener la mayor cantidad de dinero posible, entregándolas a tiempo. Si la nave entrega la pizza con tiempo de sobra, obtiene el dinero de la pizza y propina (dependiendo del tiempo sobrante). Si no la entrega a tiempo, no obtiene nada.
 
+## Level Design
+
+30 Seconds or Free es un juego dividido en niveles. Para pasar al siguiente nivel hay que realizar una cierta cantidad de entregas de pizza en un tiempo determinado. Al finalizar, hay una puntuación de estrellas determinada por la cantidad de dinero que el repartidor ha logrado obtener.
+
 ## Obstáculos
 
 ### Dificultad para el movimiento de la nave
