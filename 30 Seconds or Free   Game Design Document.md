@@ -1,7 +1,7 @@
 # Game Design Document
 # 30 Seconds or Free
 
-.
+[Trello project.](https://trello.com/b/XOYYEWK9/thirty-seconds-or-less)
 
 ## Descripción
 30 Seconds or Free es un juego estresante, en el que debemos entregar una pizza a clientes en estaciones espaciales, teniendo en cuenta la dificultad de realizar esta tarea en el espacio.
